@@ -1,0 +1,19 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+.DS_Store
+
+# internal planning docs (not distributed)
+docs/superpowers/
+.superpowers/
